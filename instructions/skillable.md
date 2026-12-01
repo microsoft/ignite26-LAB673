@@ -36,7 +36,7 @@ You'll work through three notebooks:
 
 In the virtual machine, sign into Windows using the following credentials:
 
-- **User name**: ++@lab.VirtualMachine(ILL344:Win11).Username++ 
+- **User name**: +++@lab.VirtualMachine(ILL344:Win11).Username+++
 - **Password**: +++@lab.VirtualMachine(ILL344:Win11).Password+++
 
 ## Open the project folder in Visual Studio Code

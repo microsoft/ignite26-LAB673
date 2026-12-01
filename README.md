@@ -1,29 +1,23 @@
 <a name="start-building"></a>
 
-<p align="center">
-<img src="img/banner-ignite-26.png" alt="Microsoft Ignite 2026" width="100%"/>
-</p>
+# Foundry IQ: Hands-on with knowledge graphs and agentic retrieval
 
-# [Microsoft Ignite 2026](https://ignite.microsoft.com)
-
-## 🔥LAB673: Foundry IQ: Hands-on with knowledge graphs and agentic retrieval
-
-### Session description
+### Lab description
 
 Get hands-on with what's next in Foundry IQ. Build a knowledge base that grounds answers in your documents with citations. Then go beyond classic RAG with a Microsoft-hosted agentic retriever, graph structures that connect entities and relationships across records, and topics that reveal themes across a corpus. Compare the results side by side and learn when to use each approach.
 
 ### 🚀 Getting started
 
-#### In a guided session
+#### In the hosted lab environment
 
-If you're following along during a live session:
+If you launched this lab from Microsoft AI Skills Navigator:
 
-1. Sign in to the lab environment provided for the session
-2. Follow the lab instructions in the Skillable sidebar
+1. Sign in to the virtual machine with the credentials in the lab instructions
+2. Follow the lab instructions in the sidebar
 
-#### On your own
+#### In your own Azure subscription
 
-If you're learning at your own pace:
+To run the lab with your own Azure resources:
 
 1. Clone this repository
 2. Deploy the Azure resources to your own subscription by following
@@ -42,7 +36,7 @@ inline-ontology private preview; the target Search service must have access.
 
 ### 🎯 Learning outcomes
 
-By the end of this session, you will be able to:
+By the end of this lab, you will be able to:
 
 - Build a Foundry IQ knowledge base over multiple indexes, follow its citations back to source documents, and compare standard agentic retrieval with microsoft-retriever-1
 - Use an ontology, GQL queries, and graph provenance to answer questions that follow explicit relationships across records
@@ -63,14 +57,13 @@ Pick your next step based on your learning style:
 
 | Resource | What you'll get |
 |----------|-----------------|
-| **[Ignite 2026 Next Steps](https://aka.ms/ignite26-next-steps)** | Additional session repos and materials from Microsoft Ignite 2026 |
-| **[Microsoft AI Skills Navigator](https://aka.ms/ignite26-asn)** | Discover AI skills, learning paths, and resources for your next step |
-| **[Microsoft Learn](https://aka.ms/ignite26-learn)** | Official documentation and guided learning paths on these topics |
-| **[Microsoft Foundry Community](https://aka.ms/MicrosoftFoundryDiscord-Ignite26)** | Connect with other learners and experts in our Discord community |
+| **[Microsoft AI Skills Navigator](https://aiskillsnavigator.microsoft.com/)** | Discover AI skills, learning paths, and resources for your next step |
+| **[Microsoft Learn](https://learn.microsoft.com/)** | Official documentation and guided learning paths on these topics |
+| **[Microsoft Foundry Community](https://aka.ms/foundry/discord)** | Connect with other learners and experts in our Discord community |
 
 ### 🌟 Microsoft Learn MCP Server
 
-The Microsoft Learn MCP Server gives your AI agent direct access to Microsoft's official documentation — grounded, up-to-date answers about the topics in this session.
+The Microsoft Learn MCP Server gives your AI agent direct access to Microsoft's official documentation — grounded, up-to-date answers about the topics in this lab.
 
 **GitHub Copilot CLI** — Install with:
 
